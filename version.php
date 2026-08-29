@@ -25,9 +25,9 @@
 defined('MOODLE_INTERNAL') || die();
 
 $plugin->component  = 'mod_aitrainingsim';
-$plugin->version    = 2026073100;
+$plugin->version    = 2026082901;
 $plugin->requires   = 2024042200;       // Moodle 4.4.
 $plugin->supported  = [404, 503];       // Moodle 4.4 – 5.3.
 $plugin->maturity   = MATURITY_STABLE;
-$plugin->release    = '1.1.4';
+$plugin->release    = '1.1.5'; // RELEASE RECOVERY: Republished the reviewed authoritative source under a new immutable tag because the historical tag contained a different source tree. No functional changes.
 $plugin->dependencies = ['local_aiconfig' => 2025010100001];

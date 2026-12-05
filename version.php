@@ -30,4 +30,4 @@ $plugin->requires   = 2024100700; // Moodle 4.5.
 $plugin->supported  = [405, 503];
 $plugin->maturity   = MATURITY_STABLE;
 $plugin->release    = '1.1.6';
-$plugin->dependencies = ['local_aiconfig' => 2025010100001];
+$plugin->dependencies = ['local_aiconfig' => 2025010100];

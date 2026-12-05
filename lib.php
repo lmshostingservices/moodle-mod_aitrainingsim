@@ -37,6 +37,7 @@ function aitrainingsim_add_instance(stdClass $data, $mform = null): int {
         $data->language = current_language();
     }
     $id = $DB->insert_record('aitrainingsim', $data);
+    $data->id = $id;
     aitrainingsim_grade_item_update($data);
     return $id;
 }

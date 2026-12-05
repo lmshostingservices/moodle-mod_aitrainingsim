@@ -75,7 +75,7 @@ class mod_aitrainingsim_mod_form extends moodleform_mod {
         $mform->addRule('numsteps', null, 'required', null, 'client');
 
         // Language: populate with installed Moodle language packs.
-        $languages = array_merge(['' => get_string('sitedefault', 'admin')], get_string_manager()->get_list_of_translations());
+        $languages = array_merge(['' => get_string('languagesitedefault', 'mod_aitrainingsim')], get_string_manager()->get_list_of_translations());
         $mform->addElement('select', 'language', get_string('language', 'mod_aitrainingsim'), $languages);
         $mform->setDefault('language', '');
         $mform->addHelpButton('language', 'language', 'mod_aitrainingsim');

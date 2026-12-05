@@ -8,11 +8,11 @@
 //
 // Moodle is distributed in the hope that it will be useful,
 // but WITHOUT ANY WARRANTY; without even the implied warranty of
-// MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+// MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
 // GNU General Public License for more details.
 //
 // You should have received a copy of the GNU General Public License
-// along with Moodle. If not, see <https://www.gnu.org/licenses/>.
+// along with Moodle.  If not, see <https://www.gnu.org/licenses/>.
 
 /**
  * Version details.
@@ -25,9 +25,9 @@
 defined('MOODLE_INTERNAL') || die();
 
 $plugin->component  = 'mod_aitrainingsim';
-$plugin->version    = 2026082901;
-$plugin->requires   = 2024042200;       // Moodle 4.4.
-$plugin->supported  = [404, 503];       // Moodle 4.4 – 5.3.
+$plugin->version    = 2026120500;
+$plugin->requires   = 2024100700; // Moodle 4.5.
+$plugin->supported  = [405, 503];
 $plugin->maturity   = MATURITY_STABLE;
-$plugin->release    = '1.1.5'; // RELEASE RECOVERY: Republished the reviewed authoritative source under a new immutable tag because the historical tag contained a different source tree. No functional changes.
+$plugin->release    = '1.1.6';
 $plugin->dependencies = ['local_aiconfig' => 2025010100001];

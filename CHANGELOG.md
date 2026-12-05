@@ -1,4 +1,11 @@
-## [v1.1.5] - 2026-08-29
+## 1.1.6 - 2026-12-05
+
+- First release on the LMS Labs store. Supported on Moodle 4.5 to 5.3.
+- Moodle's code checker and PHPDoc checker now pass with no errors or warnings: comments, docblocks and variable names tidied, long lines wrapped. No change to what teachers or students see.
+- Added Moodle Plugin CI on GitHub, run on Moodle 4.5, 5.2 and 5.3 with PostgreSQL and MariaDB.
+- Tested on Moodle 4.5, 5.2 and 5.3. Nothing to do after upgrading.
+
+## 1.1.5 - 2026-08-29
 
 ### Changed
 - RELEASE RECOVERY: Republished the reviewed authoritative source under a new immutable tag because the historical tag contained a different source tree. No functional changes.

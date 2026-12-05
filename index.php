@@ -8,11 +8,11 @@
 //
 // Moodle is distributed in the hope that it will be useful,
 // but WITHOUT ANY WARRANTY; without even the implied warranty of
-// MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+// MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
 // GNU General Public License for more details.
 //
 // You should have received a copy of the GNU General Public License
-// along with Moodle. If not, see <https://www.gnu.org/licenses/>.
+// along with Moodle.  If not, see <https://www.gnu.org/licenses/>.
 
 /**
  * List all AI Training Simulation instances in a course.
@@ -44,8 +44,10 @@ echo $OUTPUT->heading(get_string('modulenameplural', 'mod_aitrainingsim'));
 
 $simulations = get_all_instances_in_course('aitrainingsim', $course);
 if (!$simulations) {
-    notice(get_string('thereareno', 'moodle', get_string('modulenameplural', 'mod_aitrainingsim')),
-        new moodle_url('/course/view.php', ['id' => $course->id]));
+    notice(
+        get_string('thereareno', 'moodle', get_string('modulenameplural', 'mod_aitrainingsim')),
+        new moodle_url('/course/view.php', ['id' => $course->id])
+    );
 }
 
 $table = new html_table();

@@ -8,11 +8,11 @@
 //
 // Moodle is distributed in the hope that it will be useful,
 // but WITHOUT ANY WARRANTY; without even the implied warranty of
-// MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+// MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
 // GNU General Public License for more details.
 //
 // You should have received a copy of the GNU General Public License
-// along with Moodle. If not, see <https://www.gnu.org/licenses/>.
+// along with Moodle.  If not, see <https://www.gnu.org/licenses/>.
 
 /**
  * Activity settings form for mod_aitrainingsim.
@@ -49,8 +49,12 @@ class mod_aitrainingsim_mod_form extends moodleform_mod {
         $mform->addHelpButton('workplacesetting', 'workplacesetting', 'mod_aitrainingsim');
         $mform->addRule('workplacesetting', null, 'required', null, 'client');
 
-        $mform->addElement('textarea', 'learningobjective', get_string('learningobjective', 'mod_aitrainingsim'),
-            ['rows' => 4, 'cols' => 80]);
+        $mform->addElement(
+            'textarea',
+            'learningobjective',
+            get_string('learningobjective', 'mod_aitrainingsim'),
+            ['rows' => 4, 'cols' => 80]
+        );
         $mform->setType('learningobjective', PARAM_TEXT);
         $mform->addHelpButton('learningobjective', 'learningobjective', 'mod_aitrainingsim');
         $mform->addRule('learningobjective', null, 'required', null, 'client');

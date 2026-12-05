@@ -8,11 +8,11 @@
 //
 // Moodle is distributed in the hope that it will be useful,
 // but WITHOUT ANY WARRANTY; without even the implied warranty of
-// MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+// MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
 // GNU General Public License for more details.
 //
 // You should have received a copy of the GNU General Public License
-// along with Moodle. If not, see <https://www.gnu.org/licenses/>.
+// along with Moodle.  If not, see <https://www.gnu.org/licenses/>.
 
 /**
  * View page for mod_aitrainingsim (student and teacher entry point).
@@ -67,18 +67,24 @@ if (!$scenario) {
     echo $OUTPUT->notification(get_string('scenarionogenerated', 'mod_aitrainingsim'), 'info');
     if (has_capability('mod/aitrainingsim:regenerate', $context)) {
         $regenerateurl = new moodle_url('/mod/aitrainingsim/generate.php', ['id' => $cm->id, 'sesskey' => sesskey()]);
-        echo html_writer::link($regenerateurl, get_string('regeneratescenario', 'mod_aitrainingsim'),
-            ['class' => 'btn btn-primary']);
+        echo html_writer::link(
+            $regenerateurl,
+            get_string('regeneratescenario', 'mod_aitrainingsim'),
+            ['class' => 'btn btn-primary']
+        );
     }
     echo $OUTPUT->footer();
     exit;
 }
 
 // Check for an in-progress or completed attempt.
-$attempt = $DB->get_record_select('aitrainingsim_attempts',
+$attempt = $DB->get_record_select(
+    'aitrainingsim_attempts',
     'aitrainingsimid = :simid AND userid = :userid',
     ['simid' => $sim->id, 'userid' => $USER->id],
-    '*', IGNORE_MULTIPLE);
+    '*',
+    IGNORE_MULTIPLE
+);
 
 if ($attempt && $attempt->state === 'complete') {
     // Show debrief.

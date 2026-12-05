@@ -19,11 +19,14 @@
  *
  * @package    mod_aitrainingsim
  * @copyright  2026 LMS-Labs
- * @license    http://www.gnu.org/licenses/gpl-3.0.html GNU GPL v3 or later
+ * @license    http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
 
-defined('MOODLE_INTERNAL') || die();
-
+/**
+ * Xmldb aitrainingsim upgrade.
+ *
+ * @param mixed $oldversion
+ */
 function xmldb_aitrainingsim_upgrade($oldversion) {
     if ($oldversion < 2026073100) {
         upgrade_mod_savepoint(true, 2026073100, 'aitrainingsim');
